@@ -3,57 +3,85 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Academic homepage of Yu-Ze Li, with research interests and selected projects.">
+  <meta name="description" content="Research interests, projects, and education of Yu-Ze Li.">
   <link rel="alternate" hreflang="en" href="https://cassiopeialazy.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://cassiopeialazy.github.io/zh.html">
-  <link rel="stylesheet" href="site.css">
-  <title>Yu-Ze Li | Academic homepage</title>
+  <link rel="stylesheet" href="site.css?v=3">
+  <title>Yu-Ze Li’s Homepage</title>
 </head>
-<body>
-  <a class="skip" href="#biography">Skip to biography</a>
-  <div class="layout">
+<body id="top">
+  <a class="skip" href="#biography">Skip to content</a>
+  <header class="masthead">
+    <div class="frame">
+      <a class="brand" href="#top">Yu-Ze Li’s Homepage</a>
+      <nav class="top-links" aria-label="Main navigation">
+        <a href="#biography">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a class="lang" href="zh.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+      </nav>
+    </div>
+  </header>
+  <div class="frame layout">
     <aside aria-labelledby="name">
-      <img class="avatar" src="assets/avatar.jpg" width="92" height="92" alt="">
-      <div>
-        <h1 id="name">Yu-Ze Li</h1>
-        <p class="role">Undergraduate</p>
-        <p class="affiliation">Nankai University</p>
-        <nav class="profile-links" aria-label="Profile links">
-          <a href="https://github.com/Cassiopeialazy">GitHub</a>
-          <a class="lang" href="zh.html" lang="zh-CN" hreflang="zh-CN">中文</a>
-        </nav>
+      <div class="identity">
+        <img class="avatar" src="assets/avatar.jpg?v=3" width="319" height="319" alt="Yu-Ze Li’s GitHub avatar">
+        <div>
+          <h1 id="name">Yu-Ze Li</h1>
+          <p class="role">Undergraduate at Nankai University</p>
+          <a class="github" href="https://github.com/Cassiopeialazy">GitHub</a>
+        </div>
       </div>
-      <div class="focus">
-        <h2>Research interests</h2>
+      <section class="focus">
+        <h2>Research Interests</h2>
         <ul>
           <li>Language model agents</li>
           <li>Recursive self-improvement</li>
           <li>Post-training</li>
         </ul>
-      </div>
+      </section>
     </aside>
     <main>
       <section aria-labelledby="biography">
-        <h2 id="biography">Biography</h2>
-        <p>I am an undergraduate studying artificial intelligence at Nankai University and an incoming PhD student at the Gaoling School of Artificial Intelligence, Renmin University of China.</p>
-        <p>I am interested in how language model agents improve through experience and how to evaluate those improvements across tasks.</p>
+        <h2 id="biography">About</h2>
+        <p>I study artificial intelligence at Nankai University. I will be joining the Gaoling School of Artificial Intelligence at Renmin University of China as a PhD student.</p>
+        <p>I’m interested in how language model agents learn from experience and whether improvements on one task carry over to another.</p>
       </section>
       <section aria-labelledby="projects">
-        <h2 id="projects">Selected projects</h2>
-        <article>
-          <h3>FlashRSI</h3>
-          <p>An open-source framework for comparing methods for recursive self-improvement in language model agents. I contributed to the experiment explorer, which shows an agent’s edits alongside its evaluation scores at each iteration.</p>
-          <div class="resources">
-            <a href="https://ruc-nlpir.github.io/FlashRSI/project.html">Project page</a>
-            <a href="https://ruc-nlpir.github.io/FlashRSI/experiments/">Experiment explorer</a>
-            <a href="https://github.com/RUC-NLPIR/FlashRSI/pull/39">My contribution</a>
+        <h2 id="projects">Selected Projects</h2>
+        <article class="project">
+          <img class="cover" src="assets/flashrsi.jpg" width="640" height="144" alt="">
+          <div>
+            <h3><a href="https://ruc-nlpir.github.io/FlashRSI/project.html">FlashRSI</a></h3>
+            <p>An open-source framework for comparing how language model agents improve across tasks. I contributed to the experiment explorer, where readers can follow an agent’s edits and evaluation scores from one iteration to the next.</p>
+            <div class="resources">
+              <a href="https://github.com/RUC-NLPIR/FlashRSI">Code</a>
+              <a href="https://ruc-nlpir.github.io/FlashRSI/experiments/">Experiments</a>
+              <a href="https://github.com/RUC-NLPIR/FlashRSI/pull/39">My contribution</a>
+            </div>
           </div>
         </article>
-        <article>
-          <h3>APJ-MOACS</h3>
-          <p>A Python implementation of ant colony optimization for multi-agent pickup and delivery. It searches for routes that reduce total working time and balance the workload across agents.</p>
-          <div class="resources"><a href="https://github.com/Cassiopeialazy/APJ-MOACS">Code</a></div>
+        <article class="project">
+          <img src="assets/mapd.jpg" width="640" height="406" alt="Example pickup and delivery routes">
+          <div>
+            <h3><a href="https://github.com/Cassiopeialazy/APJ-MOACS">APJ-MOACS</a></h3>
+            <p>An ant colony algorithm for multi-agent pickup and delivery. The Python implementation searches for routes that reduce total working time while balancing the workload across agents.</p>
+            <div class="resources"><a href="https://github.com/Cassiopeialazy/APJ-MOACS">Code</a></div>
+          </div>
         </article>
+      </section>
+      <section aria-labelledby="education">
+        <h2 id="education">Education</h2>
+        <dl class="education">
+          <div>
+            <dt>Renmin University of China</dt>
+            <dd>Incoming PhD student · Gaoling School of Artificial Intelligence</dd>
+          </div>
+          <div>
+            <dt>Nankai University</dt>
+            <dd>Undergraduate · Artificial intelligence</dd>
+          </div>
+        </dl>
       </section>
     </main>
   </div>
