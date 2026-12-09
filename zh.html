@@ -3,66 +3,59 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Yu-Ze Li 的学术主页，介绍研究兴趣以及智能体自我改进和多智能体调度项目。">
-  <meta name="theme-color" content="#0d1d31">
+  <meta name="description" content="Yu-Ze Li 的学术主页、研究兴趣和代表项目。">
   <link rel="alternate" hreflang="en" href="https://cassiopeialazy.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://cassiopeialazy.github.io/zh.html">
   <link rel="stylesheet" href="site.css">
   <title>Yu-Ze Li | 学术主页</title>
 </head>
-<body id="top">
-  <a class="skip" href="#main">跳到正文</a>
-  <header>
-    <div class="wrap">
-      <a class="brand" href="#top"><span aria-hidden="true">✴</span>Cassiopeialazy</a>
-      <nav aria-label="主导航">
-        <a href="#projects">项目</a>
-        <a href="https://github.com/Cassiopeialazy">GitHub</a>
-        <a class="lang" href="index.html" lang="en" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
-  <main id="main">
-    <section class="hero" aria-labelledby="name">
-      <img class="sky" src="assets/cassiopeia.webp" alt="">
-      <div class="wrap intro">
-        <div class="intro-inner">
-          <h1 id="name">Yu-Ze Li</h1>
-          <p class="bio">我在南开大学学习人工智能，即将前往中国人民大学高瓴人工智能学院攻读博士学位。</p>
-          <ul class="topics">
-            <li>大语言模型智能体</li>
-            <li>递归自我改进</li>
-            <li>后训练</li>
-          </ul>
-        </div>
+<body>
+  <a class="skip" href="#biography">跳到个人简介</a>
+  <div class="layout">
+    <aside aria-labelledby="name">
+      <img class="avatar" src="assets/avatar.jpg" width="92" height="92" alt="">
+      <div>
+        <h1 id="name">Yu-Ze Li</h1>
+        <p class="role">本科生</p>
+        <p class="affiliation">南开大学</p>
+        <nav class="profile-links" aria-label="个人链接">
+          <a href="https://github.com/Cassiopeialazy">GitHub</a>
+          <a class="lang" href="index.html" lang="en" hreflang="en">English</a>
+        </nav>
       </div>
-    </section>
-    <section id="projects" class="wrap projects" aria-labelledby="project-heading">
-      <h2 id="project-heading">代表项目</h2>
-      <div class="project-grid">
+      <div class="focus">
+        <h2>研究兴趣</h2>
+        <ul>
+          <li>大语言模型智能体</li>
+          <li>递归自我改进</li>
+          <li>后训练</li>
+        </ul>
+      </div>
+    </aside>
+    <main>
+      <section aria-labelledby="biography">
+        <h2 id="biography">个人简介</h2>
+        <p>我在南开大学学习人工智能，即将前往中国人民大学高瓴人工智能学院攻读博士学位。</p>
+        <p>我关注语言模型智能体如何从任务经验中改进，以及如何在不同任务上评估这些改进的效果。</p>
+      </section>
+      <section aria-labelledby="projects">
+        <h2 id="projects">代表项目</h2>
         <article>
           <h3>FlashRSI</h3>
-          <p class="project-desc">FlashRSI 提供统一的实验框架，用来比较语言模型智能体的自我改进方法。我参与开发了实验浏览器，可以逐轮查看智能体修改了哪些内容，以及这些修改对应的得分变化。</p>
-          <div class="links">
+          <p>FlashRSI 是一个开源实验框架，用来比较语言模型智能体的递归自我改进方法。我参与开发了实验浏览器，可以逐轮查看智能体做了哪些修改，以及对应的评测分数。</p>
+          <div class="resources">
             <a href="https://ruc-nlpir.github.io/FlashRSI/project.html">项目主页</a>
-            <a href="https://ruc-nlpir.github.io/FlashRSI/experiments/">浏览实验记录</a>
+            <a href="https://ruc-nlpir.github.io/FlashRSI/experiments/">实验记录</a>
+            <a href="https://github.com/RUC-NLPIR/FlashRSI/pull/39">我的贡献</a>
           </div>
         </article>
         <article>
           <h3>APJ-MOACS</h3>
-          <p class="project-desc">这个项目用 Python 实现蚁群优化算法，研究如何为多个智能体分配取送任务。算法在规划路线时同时考虑两个目标：缩短总工作时间，以及让各智能体承担的工作量更均衡。</p>
-          <div class="links">
-            <a href="https://github.com/Cassiopeialazy/APJ-MOACS">查看源码</a>
-          </div>
+          <p>这个项目用 Python 实现蚁群优化算法，为多个智能体规划取送路线，同时考虑总工作时间和各智能体之间的工作量差异。</p>
+          <div class="resources"><a href="https://github.com/Cassiopeialazy/APJ-MOACS">源码</a></div>
         </article>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <div class="wrap">
-      <span>Yu-Ze Li</span>
-      <a href="#top">回到顶部</a>
-    </div>
-  </footer>
+      </section>
+    </main>
+  </div>
 </body>
 </html>
